@@ -14,7 +14,7 @@ spec:
         app: wil-playground
     spec:
       containers:
-      - name: wil-playground
-        image: wil42/playground:v1
+      - name: playground
+        image: wil42/playground:v2
         ports:
         - containerPort: 8888
